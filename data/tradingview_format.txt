@@ -1,6 +1,6 @@
 # BTC Long/Short Max Pain Levels
-# Updated: 2026-12-22 02:01:33
-# Current Price: $45,067.95
+# Updated: 2026-12-22 11:17:45
+# Current Price: $45,523.67
 
 # Format: TIMEFRAME_LONG=PRICE
 #         TIMEFRAME_SHORT=PRICE

@@ -1,61 +1,61 @@
 {
-  "timestamp": 1797904893,
-  "current_price": 45067.95,
-  "update_time": "2026-12-22 02:01:33",
+  "timestamp": 1797938265,
+  "current_price": 45523.67,
+  "update_time": "2026-12-22 11:17:45",
   "timeframes": {
     "12H": {
       "long_maxpain": 42000.0,
       "short_maxpain": 47000.0,
-      "long_distance_pct": -6.807387511524259,
-      "short_distance_pct": 4.2869711180561865,
+      "long_distance_pct": -7.740303011598139,
+      "short_distance_pct": 3.2429942489258923,
       "expiry_date": "2026-12-23",
       "days_until": 0
     },
     "24H": {
       "long_maxpain": 42000.0,
       "short_maxpain": 47000.0,
-      "long_distance_pct": -6.807387511524259,
-      "short_distance_pct": 4.2869711180561865,
+      "long_distance_pct": -7.740303011598139,
+      "short_distance_pct": 3.2429942489258923,
       "expiry_date": "2026-12-23",
       "days_until": 0
     },
     "48H": {
       "long_maxpain": 41000.0,
       "short_maxpain": 47000.0,
-      "long_distance_pct": -9.026259237440348,
-      "short_distance_pct": 4.2869711180561865,
+      "long_distance_pct": -9.936962463702944,
+      "short_distance_pct": 3.2429942489258923,
       "expiry_date": "2026-12-24",
       "days_until": 1
     },
     "3D": {
       "long_maxpain": 20000.0,
       "short_maxpain": 250000.0,
-      "long_distance_pct": -55.62256548167822,
-      "short_distance_pct": 454.71793147902224,
+      "long_distance_pct": -56.066810957903876,
+      "short_distance_pct": 449.16486302620154,
       "expiry_date": "2026-12-25",
       "days_until": 2
     },
     "1W": {
       "long_maxpain": 30000.0,
       "short_maxpain": 60000.0,
-      "long_distance_pct": -33.43384822251733,
-      "short_distance_pct": 33.13230355496534,
+      "long_distance_pct": -34.10021643685581,
+      "short_distance_pct": 31.799567126288373,
       "expiry_date": "2027-01-01",
       "days_until": 9
     },
     "2W": {
       "long_maxpain": 40000.0,
       "short_maxpain": 55000.0,
-      "long_distance_pct": -11.245130963356436,
-      "short_distance_pct": 22.0379449253849,
+      "long_distance_pct": -12.133621915807751,
+      "short_distance_pct": 20.81626986576434,
       "expiry_date": "2027-01-08",
       "days_until": 16
     },
     "1M": {
       "long_maxpain": 15000.0,
       "short_maxpain": 120000.0,
-      "long_distance_pct": -66.71692411125866,
-      "short_distance_pct": 166.2646071099307,
+      "long_distance_pct": -67.05010821842791,
+      "short_distance_pct": 163.59913425257676,
       "expiry_date": "2027-01-29",
       "days_until": 37
     }
